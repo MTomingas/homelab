@@ -1,0 +1,16 @@
+.vscode/**
+.obsidian
+.obsidian/**
+.DS_Store
+
+**/.envrc
+**/.env
+**/!.env.example
+**/.temp/
+**/.log
+
+*.iso
+*.box
+*.ova
+
+**/private/**
