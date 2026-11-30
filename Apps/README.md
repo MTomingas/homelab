@@ -17,6 +17,6 @@ The formatting of this README was inspired by [TechHutTV](https://github.com/Tec
 
 Twingate is a Zero Trust Network Access (ZTNA) platform designed to replace legacy or traditional VPNs. It provides a secure, identity-based access to private resources without the need to expose them to the public internet.
 
-**Resources:** [Documentation](DNS_and_Remote_Connection/Twingate/) | [website](https://www.twingate.com/) 
+**Resources:** [Documentation](DNS-and-Remote-Connections/Twingate/) | [website](https://www.twingate.com/) 
 
-.obsidian: [[DNS_and_Remote_Connections/Twingate/README|README]] 
+.obsidian: [[DNS-and-Remote-Connections/Twingate/README|README]] 
